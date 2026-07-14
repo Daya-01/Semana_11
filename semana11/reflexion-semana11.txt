@@ -1,0 +1,8 @@
+Una plataforma tecnológica de participación ciudadana debe tener base de datos para guardar y consultar información organizada de manera confiable.
+La autenticación de usuarios es necesaria para saber quién accede a la plataforma y qué acciones puede realizar cada persona.
+La protección de la información evita que datos sensibles sean expuestos o usados de forma indebida por terceros.
+Sin una base de datos, no habría forma eficiente de registrar causas, apoyos y usuarios en el tiempo.
+Sin autenticación, cualquier persona podría modificar o ver información que debería estar reservada para miembros autorizados.
+La privacidad y la seguridad generan confianza entre la comunidad y ayudan a que más personas participen.
+Un buen diseño responsable debe combinar datos, accesos y protección para cuidar a los ciudadanos.
+La trazabilidad también permite revisar cambios y asegurar que la plataforma funcione con transparencia.

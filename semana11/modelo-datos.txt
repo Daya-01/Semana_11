@@ -1,0 +1,24 @@
+Entidad: Causa
+
+Campos principales:
+- id
+- titulo
+- descripcion
+- fecha
+- estado
+- creador_id
+
+Propósito:
+Guardar las causas comunitarias que serán visibles en la plataforma y permitir su seguimiento.
+
+Entidad: Apoyo
+
+Campos principales:
+- id
+- causa_id
+- usuario_id
+- fecha
+- mensaje
+
+Propósito:
+Registrar los apoyos que recibe cada causa para medir la participación ciudadana y generar trazabilidad.

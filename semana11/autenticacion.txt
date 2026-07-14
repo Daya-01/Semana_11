@@ -1,0 +1,5 @@
+El login permite identificar a un usuario antes de darle acceso a ciertas funciones de la plataforma.
+Al iniciar sesión se verifica que la persona sea quien dice ser y se asignan permisos según su rol.
+Algunas rutas deben estar protegidas porque pueden contener información privada, registros internos o acciones sensibles.
+Si no se protegen esas rutas, cualquier persona podría acceder a datos confidenciales o modificar información sin autorización.
+No se deben exponer públicamente contraseñas, documentos de identidad, teléfonos, direcciones, tokens o claves de API.
